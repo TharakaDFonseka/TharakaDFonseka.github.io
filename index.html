@@ -210,6 +210,34 @@
           </article>
 
           <article class="card">
+            <h3>Beyond Correct Answers: Auditing KG Alignment in Reasoning</h3>
+            <p>
+              A case study of Qwen3-14B that separates answer correctness from entity mentions,
+              knowledge-graph alignment, and reference-path recovery in generated reasoning traces.
+              Across PrimeKG BioChem, UMLS-derived KG questions, and ICD-Bench, correct answers can
+              coexist with incomplete recovery of reference relationships, and higher graph alignment
+              does not necessarily improve answer correctness.
+            </p>
+            <p class="card-links">
+              <a href="assets/papers/beyond-correct.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Do Small Language Models Benefit from Context Like Humans?</h3>
+            <p>
+              A human–model comparison of how relevant evidence helps question answering. Across 660
+              responses from 17 participants, human accuracy rose from 47.0% without context to 71.5%
+              with context. Ten small language models also improved, and on fictional-document questions
+              several models exceeded human with-context accuracy — showing a shared benefit from
+              evidence, without implying the same underlying process.
+            </p>
+            <p class="card-links">
+              <a href="assets/papers/slm-context.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+            </p>
+          </article>
+
+          <article class="card">
             <h3>PoPStat: Linking Population Pyramids to Disease Mortality</h3>
             <p>
               Devised <em>PoPDivergence</em> and <em>PoPStat</em>, two metrics that condense a country's full
@@ -433,6 +461,52 @@
   journal = {arXiv preprint arXiv:2609.12230},
   year    = {2026},
   url     = {https://arxiv.org/abs/2609.12230}
+}</pre>
+            </div>
+          </li>
+          <li class="pub-item">
+            <img class="pub-thumb" src="assets/pubs/beyond-correct.png" alt="Pipeline for source-grounded analysis of biomedical reasoning traces" />
+            <div class="pub-meta">
+              <p class="pub-title">Beyond Correct Answers: Auditing Knowledge-Graph Alignment in Fine-Tuned Small Language Model Reasoning</p>
+              <p class="pub-authors"><strong>Tharaka Fonseka</strong>, Niraj K. Jha, Jianqing Fan</p>
+              <p class="pub-venue">Preprint, 2026</p>
+              <p class="pub-actions">
+                <button type="button" class="pub-toggle" data-panel="abs">Abs</button>
+                <a href="assets/papers/beyond-correct.pdf" target="_blank" rel="noopener">PDF</a>
+                <button type="button" class="pub-toggle" data-panel="bib">Bib</button>
+              </p>
+              <div class="pub-panel pub-abs" hidden>
+                Correct answers do not establish how domain knowledge is expressed in generated reasoning. We study Qwen3-14B traces across PrimeKG-grounded BioChem questions, a UMLS-derived biomedical KG, and ICD-Bench, distinguishing answer correctness, entity mentions, KG alignment, and reference-path recovery. SFT can increase alignment with reference evidence even when answers remain incorrect, and correct responses often mention reference entities without recovering their connecting relationships. Increased graph alignment does not necessarily correspond to improved answer correctness.
+              </div>
+              <pre class="pub-panel pub-bib" hidden>@article{fonseka2026beyond,
+  title   = {Beyond Correct Answers: Auditing Knowledge-Graph Alignment in Fine-Tuned Small Language Model Reasoning},
+  author  = {Fonseka, Tharaka and Jha, Niraj K. and Fan, Jianqing},
+  year    = {2026},
+  note    = {Preprint},
+  url     = {https://tharakadfonseka.github.io/assets/papers/beyond-correct.pdf}
+}</pre>
+            </div>
+          </li>
+          <li class="pub-item">
+            <img class="pub-thumb" src="assets/pubs/slm-context.png" alt="Human and model accuracy with and without context" />
+            <div class="pub-meta">
+              <p class="pub-title">Do Small Language Models Benefit from Context Like Humans?</p>
+              <p class="pub-authors"><strong>Tharaka D. Fonseka</strong></p>
+              <p class="pub-venue">Preprint, 2026</p>
+              <p class="pub-actions">
+                <button type="button" class="pub-toggle" data-panel="abs">Abs</button>
+                <a href="assets/papers/slm-context.pdf" target="_blank" rel="noopener">PDF</a>
+                <button type="button" class="pub-toggle" data-panel="bib">Bib</button>
+              </p>
+              <div class="pub-panel pub-abs" hidden>
+                Relevant evidence can improve question answering, but do humans and small language models benefit similarly? Across 660 responses from 17 participants, human accuracy increased from 47.0% without context to 71.5% with context. Ten models also improved across yes/no, multiple-choice, and free-text items; on fictional-document questions, nine models answered every item correctly with context, compared with 63.3% human accuracy. Parameter count alone did not predict performance. The results show a shared behavioral benefit from evidence, while leaving open whether humans and models interpret that evidence through comparable processes.
+              </div>
+              <pre class="pub-panel pub-bib" hidden>@article{fonseka2026slm,
+  title   = {Do Small Language Models Benefit from Context Like Humans?},
+  author  = {Fonseka, Tharaka D.},
+  year    = {2026},
+  note    = {Preprint},
+  url     = {https://tharakadfonseka.github.io/assets/papers/slm-context.pdf}
 }</pre>
             </div>
           </li>
