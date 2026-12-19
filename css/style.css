@@ -293,6 +293,12 @@ main,
 .card p { color: var(--ink-soft); font-size: 0.86rem; }
 
 .card-links { margin-top: 12px; font-size: 0.86rem; }
+.card-status {
+  margin-top: 12px;
+  color: var(--accent);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
 
 .plain-list { list-style: none; }
 .plain-list li {
