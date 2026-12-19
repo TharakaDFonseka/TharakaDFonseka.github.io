@@ -328,21 +328,76 @@ main,
   color: var(--ink);
 }
 
-.pub-list { list-style: none; counter-reset: pub; }
+.pub-selected {
+  list-style: none;
+  counter-reset: pub;
+}
 
-.pub-list li {
-  padding: 16px 18px;
-  margin-bottom: 12px;
-  background: var(--bg-alt);
-  border-left: 3px solid var(--accent);
-  border-radius: 0 var(--radius) var(--radius) 0;
+.pub-item {
+  display: grid;
+  grid-template-columns: 128px 1fr;
+  gap: 16px;
+  align-items: start;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
   color: var(--ink-soft);
   font-size: 0.86rem;
 }
+.pub-item:last-child { border-bottom: none; }
+.pub-item:not(:has(.pub-thumb)) { grid-template-columns: 1fr; }
 
-.pub-title { font-weight: 600; color: var(--ink); font-size: 0.86rem; }
-.pub-venue { font-style: italic; color: var(--ink-faint); }
-.pub-links { font-size: 0.86rem; }
+.pub-thumb {
+  width: 128px;
+  height: 92px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.pub-meta { min-width: 0; }
+
+.pub-title { font-weight: 600; color: var(--ink); font-size: 0.86rem; margin-bottom: 4px; }
+.pub-authors { margin-bottom: 3px; }
+.pub-venue { font-style: italic; color: var(--ink-faint); margin-bottom: 8px; }
+
+.pub-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+.pub-actions a,
+.pub-actions button {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: var(--accent-dark);
+  cursor: pointer;
+  text-decoration: none;
+}
+.pub-actions a:hover,
+.pub-actions button:hover,
+.pub-actions button.active {
+  text-decoration: underline;
+}
+
+.pub-panel {
+  margin-top: 10px;
+  padding: 12px 14px;
+  background: var(--bg-alt);
+  border-radius: 8px;
+  color: var(--ink-soft);
+  line-height: 1.55;
+}
+.pub-bib {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.78rem;
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
 
 .badge {
   display: inline-block;
@@ -475,6 +530,8 @@ main,
   .card-grid, .card-grid.two-col { grid-template-columns: 1fr; }
   .timeline-item { grid-template-columns: 1fr; gap: 4px; }
   .news-list li { grid-template-columns: 84px 1fr; gap: 12px; }
+  .pub-item { grid-template-columns: 96px 1fr; gap: 12px; }
+  .pub-thumb { width: 96px; height: 72px; }
 
   /* Sidebar collapses back into a sticky top bar with a hamburger menu */
   .site-nav {

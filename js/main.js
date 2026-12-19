@@ -31,7 +31,7 @@ sections.forEach((s) => navObserver.observe(s));
 
 // Subtle scroll-reveal for cards, list items, and timeline entries
 const revealTargets = document.querySelectorAll(
-  ".card, .timeline-item, .news-list li, .pub-list li, .award-list li"
+  ".card, .timeline-item, .news-list li, .pub-item, .award-list li"
 );
 revealTargets.forEach((el) => el.classList.add("reveal"));
 
@@ -47,3 +47,19 @@ const revealObserver = new IntersectionObserver(
   { threshold: 0.08 }
 );
 revealTargets.forEach((el) => revealObserver.observe(el));
+
+document.querySelectorAll(".pub-toggle").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const item = btn.closest(".pub-item");
+    const panel = item.querySelector(`.pub-${btn.dataset.panel}`);
+    const willOpen = panel.hidden;
+    item.querySelectorAll(".pub-panel").forEach((p) => {
+      p.hidden = true;
+    });
+    item.querySelectorAll(".pub-toggle").forEach((b) => b.classList.remove("active"));
+    if (willOpen) {
+      panel.hidden = false;
+      btn.classList.add("active");
+    }
+  });
+});

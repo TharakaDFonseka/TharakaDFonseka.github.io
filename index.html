@@ -49,7 +49,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=13" />
+  <link rel="stylesheet" href="css/style.css?v=14" />
 </head>
 <body>
 
@@ -285,59 +285,179 @@
     <section class="section" id="publications">
       <div class="container">
         <h2>Publications</h2>
-        <p class="section-note">&dagger; denotes equal contribution</p>
+        <p class="section-note">Click Abs for the abstract. &dagger; denotes equal contribution.</p>
 
         <h3 class="pub-group">Journal Articles</h3>
-        <ol class="pub-list">
-          <li>
-            <span class="pub-title">Performance Benchmarking of Psychomotor Skills Using Wearable Devices: An Application in Sport</span><br />
-            <strong>Tharaka Fonseka</strong>&dagger;, Mahela Pandukabhaya&dagger;, Madhumini Kulathunge, Roshan Godaliyadda, Parakrama Ekanayake, Chanaka Senanayake, Vijitha Herath<br />
-            <span class="pub-venue">IEEE Access, vol. 13, pp. 25432–25445, 2025</span><br />
-            <span class="pub-links"><a href="https://doi.org/10.1109/ACCESS.2025.3536837" target="_blank" rel="noopener">DOI</a> · <a href="https://arxiv.org/abs/2411.16168" target="_blank" rel="noopener">arXiv</a></span>
+        <ol class="pub-selected">
+          <li class="pub-item">
+            <img class="pub-thumb" src="assets/pubs/psychomotor.png" alt="Wearable IMU placement and orientation axes" />
+            <div class="pub-meta">
+              <p class="pub-title">Performance Benchmarking of Psychomotor Skills Using Wearable Devices: An Application in Sport</p>
+              <p class="pub-authors"><strong>Tharaka Fonseka</strong>&dagger;, Mahela Pandukabhaya&dagger;, Madhumini Kulathunge, Roshan Godaliyadda, Parakrama Ekanayake, Chanaka Senanayake, Vijitha Herath</p>
+              <p class="pub-venue">IEEE Access, vol. 13, pp. 25432–25445, 2025</p>
+              <p class="pub-actions">
+                <button type="button" class="pub-toggle" data-panel="abs">Abs</button>
+                <a href="https://doi.org/10.1109/ACCESS.2025.3536837" target="_blank" rel="noopener">DOI</a>
+                <a href="https://arxiv.org/abs/2411.16168" target="_blank" rel="noopener">arXiv</a>
+                <button type="button" class="pub-toggle" data-panel="bib">Bib</button>
+              </p>
+              <div class="pub-panel pub-abs" hidden>
+                Mastering psychomotor skills in sports, rehabilitation, and professional training requires a precise understanding of motion patterns and performance metrics. We propose a framework that maps IMU motion trajectories of a psychomotor task into a performance space using task-specific quality metrics, identifies a benchmark cluster of optimal performance, and links deviations back to remedial actions in motion space. The framework is validated on a table tennis forehand stroke case study.
+              </div>
+              <pre class="pub-panel pub-bib" hidden>@article{fonseka2025psychomotor,
+  title   = {Performance Benchmarking of Psychomotor Skills Using Wearable Devices: An Application in Sport},
+  author  = {Fonseka, Tharaka and Pandukabhaya, Mahela and Kulathunge, Madhumini and Godaliyadda, Roshan and Ekanayake, Parakrama and Senanayake, Chanaka and Herath, Vijitha},
+  journal = {IEEE Access},
+  volume  = {13},
+  pages   = {25432--25445},
+  year    = {2025},
+  doi     = {10.1109/ACCESS.2025.3536837}
+}</pre>
+            </div>
           </li>
-          <li>
-            <span class="pub-title">The Influence of Social Interactions in Mitigating Psychological Distress During the COVID-19 Pandemic: A Study in Sri Lanka</span><br />
-            Isuru Thilakasiri, <strong>Tharaka Fonseka</strong>, Isuri Yapa, Roshan Godaliyadda, Vijitha Herath, Ramila Thowfeek, Anuruddika Rathnayake, Parakrama Ekanayake, Janaka Ekanayake<br />
-            <span class="pub-venue">Frontiers in Psychology — Personality and Social Psychology, 2024</span><br />
-            <span class="pub-links"><a href="https://doi.org/10.3389/fpsyg.2024.1491805" target="_blank" rel="noopener">DOI</a></span>
+          <li class="pub-item">
+            <img class="pub-thumb" src="assets/pubs/frontiers.jpg" alt="District-level survey population compared with Sri Lanka" />
+            <div class="pub-meta">
+              <p class="pub-title">The Influence of Social Interactions in Mitigating Psychological Distress During the COVID-19 Pandemic: A Study in Sri Lanka</p>
+              <p class="pub-authors">Isuru Thilakasiri, <strong>Tharaka Fonseka</strong>, Isuri Yapa, Roshan Godaliyadda, Vijitha Herath, Ramila Thowfeek, Anuruddika Rathnayake, Parakrama Ekanayake, Janaka Ekanayake</p>
+              <p class="pub-venue">Frontiers in Psychology — Personality and Social Psychology, 2024</p>
+              <p class="pub-actions">
+                <button type="button" class="pub-toggle" data-panel="abs">Abs</button>
+                <a href="https://doi.org/10.3389/fpsyg.2024.1491805" target="_blank" rel="noopener">DOI</a>
+                <button type="button" class="pub-toggle" data-panel="bib">Bib</button>
+              </p>
+              <div class="pub-panel pub-abs" hidden>
+                Using a survey of 3,020 households across Sri Lanka, we assess the psychological impact of COVID-19 across socioeconomic backgrounds. Factor analysis and unsupervised clustering identify two groups — “Outgoing” and “Reserved” — showing that interpersonal relationships helped the former maintain better mental well-being, while the latter experienced higher loneliness. The results offer policy-relevant insights for mental-health strategies in future crises.
+              </div>
+              <pre class="pub-panel pub-bib" hidden>@article{thilakasiri2024social,
+  title   = {The Influence of Social Interactions in Mitigating Psychological Distress During the {COVID-19} Pandemic: A Study in {Sri Lanka}},
+  author  = {Thilakasiri, Isuru and Fonseka, Tharaka and Yapa, Isuri and Godaliyadda, Roshan and Herath, Vijitha and Thowfeek, Ramila and Rathnayake, Anuruddika and Ekanayake, Parakrama and Ekanayake, Janaka},
+  journal = {Frontiers in Psychology},
+  year    = {2024},
+  doi     = {10.3389/fpsyg.2024.1491805}
+}</pre>
+            </div>
           </li>
         </ol>
 
         <h3 class="pub-group">Conference Papers</h3>
-        <ol class="pub-list">
-          <li>
-            <span class="pub-title">PoPStat&ndash;COVID19: Leveraging Population Pyramids to Quantify Demographic Vulnerability to COVID-19</span><br />
-            Buddhi Wijenayake, Athulya Ratnayake, Lelumi Edirisinghe, Uditha Wijeratne, <strong>Tharaka Fonseka</strong>, Roshan Godaliyadda, Samath Dharmaratne, Parakrama Ekanayake, Vijitha Herath, Inosha Alwis, Supun Manathunga<br />
-            <span class="pub-venue">International Conference on Advances in ICT for Emerging Regions (ICTer), pp. 332&ndash;345, 2025</span><br />
-            <span class="pub-links"><a href="https://arxiv.org/abs/2509.14213" target="_blank" rel="noopener">arXiv</a></span>
+        <ol class="pub-selected">
+          <li class="pub-item">
+            <img class="pub-thumb" src="assets/pubs/popstat_covid.png" alt="Expansive population pyramid schematic" />
+            <div class="pub-meta">
+              <p class="pub-title">PoPStat&ndash;COVID19: Leveraging Population Pyramids to Quantify Demographic Vulnerability to COVID-19</p>
+              <p class="pub-authors">Buddhi Wijenayake, Athulya Ratnayake, Lelumi Edirisinghe, Uditha Wijeratne, <strong>Tharaka Fonseka</strong>, Roshan Godaliyadda, Samath Dharmaratne, Parakrama Ekanayake, Vijitha Herath, Inosha Alwis, Supun Manathunga</p>
+              <p class="pub-venue">International Conference on Advances in ICT for Emerging Regions (ICTer), pp. 332&ndash;345, 2025</p>
+              <p class="pub-actions">
+                <button type="button" class="pub-toggle" data-panel="abs">Abs</button>
+                <a href="https://arxiv.org/abs/2509.14213" target="_blank" rel="noopener">arXiv</a>
+                <button type="button" class="pub-toggle" data-panel="bib">Bib</button>
+              </p>
+              <div class="pub-panel pub-abs" hidden>
+                We extend the PoPStat framework to COVID-19, computing PoPDivergence from an optimized reference pyramid (Malta) for 180+ countries and correlating it with log-transformed incidence and mortality. The resulting PoPStat–COVID19 metric yields strong negative correlations for cases (r = −0.86) and deaths (r = −0.82), and outperforms standard indicators such as GDP per capita and median age for fatality burden.
+              </div>
+              <pre class="pub-panel pub-bib" hidden>@inproceedings{wijenayake2025popstatcovid,
+  title     = {{PoPStat--COVID19}: Leveraging Population Pyramids to Quantify Demographic Vulnerability to {COVID-19}},
+  author    = {Wijenayake, Buddhi and Ratnayake, Athulya and Edirisinghe, Lelumi and Wijeratne, Uditha and Fonseka, Tharaka and Godaliyadda, Roshan and Dharmaratne, Samath and Ekanayake, Parakrama and Herath, Vijitha and Alwis, Inosha and Manathunga, Supun},
+  booktitle = {International Conference on Advances in ICT for Emerging Regions (ICTer)},
+  pages     = {332--345},
+  year      = {2025},
+  eprint    = {2509.14213}
+}</pre>
+            </div>
           </li>
-          <li>
-            <span class="pub-title">Correlation Analysis of Age Structure Metrics and Cause-Specific Mortality: A Global and WHO Regional Comparison using the Top 5 Causes of Death in 2021</span><br />
-            Lelumi Edirisinghe, Buddhi Wijenayake, Athulya Ratnayake, <strong>Tharaka Fonseka</strong>, Roshan Godaliyadda, Samath Dharmaratne, Parakrama Ekanayake, Vijitha Herath<br />
-            <span class="pub-venue">Faculty of Applied Science, University of Vavuniya, Sri Lanka, 2025</span>
+          <li class="pub-item">
+            <div class="pub-meta">
+              <p class="pub-title">Correlation Analysis of Age Structure Metrics and Cause-Specific Mortality: A Global and WHO Regional Comparison using the Top 5 Causes of Death in 2021</p>
+              <p class="pub-authors">Lelumi Edirisinghe, Buddhi Wijenayake, Athulya Ratnayake, <strong>Tharaka Fonseka</strong>, Roshan Godaliyadda, Samath Dharmaratne, Parakrama Ekanayake, Vijitha Herath</p>
+              <p class="pub-venue">Faculty of Applied Science, University of Vavuniya, Sri Lanka, 2025</p>
+              <p class="pub-actions">
+                <button type="button" class="pub-toggle" data-panel="abs">Abs</button>
+                <button type="button" class="pub-toggle" data-panel="bib">Bib</button>
+              </p>
+              <div class="pub-panel pub-abs" hidden>
+                This study compares age-structure metrics with cause-specific mortality globally and across WHO regions, focusing on the top five causes of death in 2021, and examines how demographic summaries relate to mortality patterns beyond a single national snapshot.
+              </div>
+              <pre class="pub-panel pub-bib" hidden>@inproceedings{edirisinghe2025agestructure,
+  title     = {Correlation Analysis of Age Structure Metrics and Cause-Specific Mortality: A Global and {WHO} Regional Comparison using the Top 5 Causes of Death in 2021},
+  author    = {Edirisinghe, Lelumi and Wijenayake, Buddhi and Ratnayake, Athulya and Fonseka, Tharaka and Godaliyadda, Roshan and Dharmaratne, Samath and Ekanayake, Parakrama and Herath, Vijitha},
+  booktitle = {Faculty of Applied Science, University of Vavuniya},
+  year      = {2025}
+}</pre>
+            </div>
           </li>
-          <li>
-            <span class="pub-title">Quality Assessment of Welding Using Regression Analysis of Biomechanical Data</span>
-            <span class="badge">Best Paper Award</span><br />
-            Mahela Pandukabhaya, <strong>Tharaka Fonseka</strong>, Madhumini Kulathunge, Roshan Godaliyadda, Parakrama Ekanayake, Chanaka Senanayake, Pramila Gamage, Vijitha Herath<br />
-            <span class="pub-venue">Moratuwa Engineering Research Conference (MERCon), Sri Lanka, 2024</span><br />
-            <span class="pub-links"><a href="https://doi.org/10.1109/MERCon63886.2024.10689188" target="_blank" rel="noopener">DOI</a></span>
+          <li class="pub-item">
+            <div class="pub-meta">
+              <p class="pub-title">Quality Assessment of Welding Using Regression Analysis of Biomechanical Data <span class="badge">Best Paper Award</span></p>
+              <p class="pub-authors">Mahela Pandukabhaya, <strong>Tharaka Fonseka</strong>, Madhumini Kulathunge, Roshan Godaliyadda, Parakrama Ekanayake, Chanaka Senanayake, Pramila Gamage, Vijitha Herath</p>
+              <p class="pub-venue">Moratuwa Engineering Research Conference (MERCon), Sri Lanka, 2024</p>
+              <p class="pub-actions">
+                <button type="button" class="pub-toggle" data-panel="abs">Abs</button>
+                <a href="https://doi.org/10.1109/MERCon63886.2024.10689188" target="_blank" rel="noopener">DOI</a>
+                <button type="button" class="pub-toggle" data-panel="bib">Bib</button>
+              </p>
+              <div class="pub-panel pub-abs" hidden>
+                Wearable IMU sensors capture hand movements during welding for non-intrusive, real-time psychomotor assessment. Machine learning and deep learning models predict welding quality parameters such as path symmetry, and a grading method maps biomechanical signatures to skill levels from beginner to expert.
+              </div>
+              <pre class="pub-panel pub-bib" hidden>@inproceedings{pandukabhaya2024welding,
+  title     = {Quality Assessment of Welding Using Regression Analysis of Biomechanical Data},
+  author    = {Pandukabhaya, Mahela and Fonseka, Tharaka and Kulathunge, Madhumini and Godaliyadda, Roshan and Ekanayake, Parakrama and Senanayake, Chanaka and Gamage, Pramila and Herath, Vijitha},
+  booktitle = {2024 Moratuwa Engineering Research Conference (MERCon)},
+  pages     = {376--381},
+  year      = {2024},
+  doi       = {10.1109/MERCon63886.2024.10689188}
+}</pre>
+            </div>
           </li>
         </ol>
 
         <h3 class="pub-group">Preprints</h3>
-        <ol class="pub-list">
-          <li>
-            <span class="pub-title">Repair Before Reinforce: Context-Augmented Knowledge Graph Reasoning for Multi-Hop Question Answering</span><br />
-            <strong>Tharaka D. Fonseka</strong>, Niraj K. Jha<br />
-            <span class="pub-venue">arXiv:2609.12230, 2026</span><br />
-            <span class="pub-links"><a href="https://doi.org/10.48550/arXiv.2609.12230" target="_blank" rel="noopener">DOI</a> · <a href="https://arxiv.org/abs/2609.12230" target="_blank" rel="noopener">arXiv</a></span>
+        <ol class="pub-selected">
+          <li class="pub-item">
+            <img class="pub-thumb" src="assets/pubs/repair.png" alt="Gastroparesis knowledge-graph subgraph" />
+            <div class="pub-meta">
+              <p class="pub-title">Repair Before Reinforce: Context-Augmented Knowledge Graph Reasoning for Multi-Hop Question Answering</p>
+              <p class="pub-authors"><strong>Tharaka D. Fonseka</strong>, Niraj K. Jha</p>
+              <p class="pub-venue">arXiv, 2026</p>
+              <p class="pub-actions">
+                <button type="button" class="pub-toggle" data-panel="abs">Abs</button>
+                <a href="https://arxiv.org/abs/2609.12230" target="_blank" rel="noopener">arXiv</a>
+                <button type="button" class="pub-toggle" data-panel="bib">Bib</button>
+              </p>
+              <div class="pub-panel pub-abs" hidden>
+                We propose a context-augmented training framework for multi-hop QA over knowledge graphs. Supporting triples from the same source text form a context graph; an LLM-judged adaptive repair pipeline then strengthens one-hop facts before reinforcement learning. Validated on GraphMERT-extracted Gastroparesis and Diabetes KGs, context-augmented supervision and RL from repaired checkpoints improve 3-, 4-, and 5-hop reasoning.
+              </div>
+              <pre class="pub-panel pub-bib" hidden>@article{fonseka2026repair,
+  title   = {Repair Before Reinforce: Context-Augmented Knowledge Graph Reasoning for Multi-Hop Question Answering},
+  author  = {Fonseka, Tharaka D. and Jha, Niraj K.},
+  journal = {arXiv preprint arXiv:2609.12230},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2609.12230}
+}</pre>
+            </div>
           </li>
-          <li>
-            <span class="pub-title">Devising PoPStat: A Metric Bridging Population Pyramids with Global Disease Mortality</span><br />
-            <strong>Tharaka Fonseka</strong>, Buddhi Wijenayake, Athulya Ratnayake, Inosha Alwis, Supun Manathunga, Roshan Godaliyadda, Vijitha Herath, Isuru Pamuditha, Parakrama Ekanayake, Samath Dharmarathne<br />
-            <span class="pub-venue">arXiv:2501.11514, 2025</span><br />
-            <span class="pub-links"><a href="https://arxiv.org/abs/2501.11514" target="_blank" rel="noopener">arXiv</a></span>
+          <li class="pub-item">
+            <img class="pub-thumb" src="assets/pubs/popstat.png" alt="Constrictive population pyramid schematic" />
+            <div class="pub-meta">
+              <p class="pub-title">Devising PoPStat: A Metric Bridging Population Pyramids with Global Disease Mortality</p>
+              <p class="pub-authors"><strong>Tharaka Fonseka</strong>, Buddhi Wijenayake, Athulya Ratnayake, Inosha Alwis, Supun Manathunga, Roshan Godaliyadda, Vijitha Herath, Isuru Pamuditha, Parakrama Ekanayake, Samath Dharmarathne</p>
+              <p class="pub-venue">arXiv, 2025</p>
+              <p class="pub-actions">
+                <button type="button" class="pub-toggle" data-panel="abs">Abs</button>
+                <a href="https://arxiv.org/abs/2501.11514" target="_blank" rel="noopener">arXiv</a>
+                <button type="button" class="pub-toggle" data-panel="bib">Bib</button>
+              </p>
+              <div class="pub-panel pub-abs" hidden>
+                We introduce PoPDivergence, a KL-divergence measure of a country’s full population pyramid against an optimized reference, and PoPStat, its correlation with cause-specific mortality across 371 diseases and 180 countries. The metrics outperform traditional indicators such as median age, GDP per capita, and HDI for many causes, and show that NCD mortality concentrates in constrictive pyramids while communicable-disease mortality concentrates in expansive ones.
+              </div>
+              <pre class="pub-panel pub-bib" hidden>@article{fonseka2025popstat,
+  title   = {Devising {PoPStat}: A Metric Bridging Population Pyramids with Global Disease Mortality},
+  author  = {Fonseka, Tharaka and Wijenayake, Buddhi and Ratnayake, Athulya and Alwis, Inosha and Manathunga, Supun and Godaliyadda, Roshan and Herath, Vijitha and Pamuditha, Isuru and Ekanayake, Parakrama and Dharmarathne, Samath},
+  journal = {arXiv preprint arXiv:2501.11514},
+  year    = {2025},
+  url     = {https://arxiv.org/abs/2501.11514}
+}</pre>
+            </div>
           </li>
         </ol>
       </div>
@@ -520,6 +640,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=2"></script>
 </body>
 </html>
