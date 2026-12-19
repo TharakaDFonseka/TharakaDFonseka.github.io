@@ -49,7 +49,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=14" />
+  <link rel="stylesheet" href="css/style.css?v=15" />
 </head>
 <body>
 
@@ -206,6 +206,17 @@
             <p class="card-links">
               <a href="https://arxiv.org/abs/2609.12230" target="_blank" rel="noopener">arXiv</a> ·
               <a href="https://doi.org/10.48550/arXiv.2609.12230" target="_blank" rel="noopener">DOI</a>
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Self-Proving Language Models for Verifiable Reasoning</h3>
+            <p class="card-meta">JHA Lab &middot; Aug 2026 &ndash; Present</p>
+            <p>
+              Investigating self-proving learning frameworks inspired by Prof. Shafi Goldwasser’s work on
+              verifiable language model reasoning. Developing ontology-grounded supervision using SNOMED CT
+              and automated reasoners to construct formally validated training examples, and exploring whether
+              language models can learn to produce and recover verifiable reasoning representations.
             </p>
           </article>
 
@@ -395,6 +406,7 @@
             </div>
           </li>
           <li class="pub-item">
+            <img class="pub-thumb pub-thumb-contain" src="assets/pubs/age-structure.jpg" alt="World map of population density" />
             <div class="pub-meta">
               <p class="pub-title">Correlation Analysis of Age Structure Metrics and Cause-Specific Mortality: A Global and WHO Regional Comparison using the Top 5 Causes of Death in 2021</p>
               <p class="pub-authors">Lelumi Edirisinghe, Buddhi Wijenayake, Athulya Ratnayake, <strong>Tharaka Fonseka</strong>, Roshan Godaliyadda, Samath Dharmaratne, Parakrama Ekanayake, Vijitha Herath</p>
@@ -415,6 +427,7 @@
             </div>
           </li>
           <li class="pub-item">
+            <img class="pub-thumb" src="assets/pubs/welding.jpg" alt="Welder wearing IMU sensors during a welding task" />
             <div class="pub-meta">
               <p class="pub-title">Quality Assessment of Welding Using Regression Analysis of Biomechanical Data <span class="badge">Best Paper Award</span></p>
               <p class="pub-authors">Mahela Pandukabhaya, <strong>Tharaka Fonseka</strong>, Madhumini Kulathunge, Roshan Godaliyadda, Parakrama Ekanayake, Chanaka Senanayake, Pramila Gamage, Vijitha Herath</p>
@@ -461,52 +474,6 @@
   journal = {arXiv preprint arXiv:2609.12230},
   year    = {2026},
   url     = {https://arxiv.org/abs/2609.12230}
-}</pre>
-            </div>
-          </li>
-          <li class="pub-item">
-            <img class="pub-thumb" src="assets/pubs/beyond-correct.png" alt="Pipeline for source-grounded analysis of biomedical reasoning traces" />
-            <div class="pub-meta">
-              <p class="pub-title">Beyond Correct Answers: Auditing Knowledge-Graph Alignment in Fine-Tuned Small Language Model Reasoning</p>
-              <p class="pub-authors"><strong>Tharaka Fonseka</strong>, Niraj K. Jha, Jianqing Fan</p>
-              <p class="pub-venue">Preprint, 2026</p>
-              <p class="pub-actions">
-                <button type="button" class="pub-toggle" data-panel="abs">Abs</button>
-                <a href="assets/papers/beyond-correct.pdf" target="_blank" rel="noopener">PDF</a>
-                <button type="button" class="pub-toggle" data-panel="bib">Bib</button>
-              </p>
-              <div class="pub-panel pub-abs" hidden>
-                Correct answers do not establish how domain knowledge is expressed in generated reasoning. We study Qwen3-14B traces across PrimeKG-grounded BioChem questions, a UMLS-derived biomedical KG, and ICD-Bench, distinguishing answer correctness, entity mentions, KG alignment, and reference-path recovery. SFT can increase alignment with reference evidence even when answers remain incorrect, and correct responses often mention reference entities without recovering their connecting relationships. Increased graph alignment does not necessarily correspond to improved answer correctness.
-              </div>
-              <pre class="pub-panel pub-bib" hidden>@article{fonseka2026beyond,
-  title   = {Beyond Correct Answers: Auditing Knowledge-Graph Alignment in Fine-Tuned Small Language Model Reasoning},
-  author  = {Fonseka, Tharaka and Jha, Niraj K. and Fan, Jianqing},
-  year    = {2026},
-  note    = {Preprint},
-  url     = {https://tharakadfonseka.github.io/assets/papers/beyond-correct.pdf}
-}</pre>
-            </div>
-          </li>
-          <li class="pub-item">
-            <img class="pub-thumb" src="assets/pubs/slm-context.png" alt="Human and model accuracy with and without context" />
-            <div class="pub-meta">
-              <p class="pub-title">Do Small Language Models Benefit from Context Like Humans?</p>
-              <p class="pub-authors"><strong>Tharaka D. Fonseka</strong></p>
-              <p class="pub-venue">Preprint, 2026</p>
-              <p class="pub-actions">
-                <button type="button" class="pub-toggle" data-panel="abs">Abs</button>
-                <a href="assets/papers/slm-context.pdf" target="_blank" rel="noopener">PDF</a>
-                <button type="button" class="pub-toggle" data-panel="bib">Bib</button>
-              </p>
-              <div class="pub-panel pub-abs" hidden>
-                Relevant evidence can improve question answering, but do humans and small language models benefit similarly? Across 660 responses from 17 participants, human accuracy increased from 47.0% without context to 71.5% with context. Ten models also improved across yes/no, multiple-choice, and free-text items; on fictional-document questions, nine models answered every item correctly with context, compared with 63.3% human accuracy. Parameter count alone did not predict performance. The results show a shared behavioral benefit from evidence, while leaving open whether humans and models interpret that evidence through comparable processes.
-              </div>
-              <pre class="pub-panel pub-bib" hidden>@article{fonseka2026slm,
-  title   = {Do Small Language Models Benefit from Context Like Humans?},
-  author  = {Fonseka, Tharaka D.},
-  year    = {2026},
-  note    = {Preprint},
-  url     = {https://tharakadfonseka.github.io/assets/papers/slm-context.pdf}
 }</pre>
             </div>
           </li>

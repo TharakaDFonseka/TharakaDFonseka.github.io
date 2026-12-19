@@ -355,6 +355,14 @@ main,
   border: 1px solid var(--line);
   background: #fff;
 }
+.pub-thumb-contain { object-fit: contain; }
+
+.card-meta {
+  color: var(--ink-faint);
+  font-size: 0.8rem;
+  font-style: italic;
+  margin: -4px 0 8px;
+}
 
 .pub-meta { min-width: 0; }
 
